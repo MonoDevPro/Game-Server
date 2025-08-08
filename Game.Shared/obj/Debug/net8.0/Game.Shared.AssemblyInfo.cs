@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Game.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a920f9aa7b0520415010f17fafe888b9b1d8edb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Game.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Game.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
