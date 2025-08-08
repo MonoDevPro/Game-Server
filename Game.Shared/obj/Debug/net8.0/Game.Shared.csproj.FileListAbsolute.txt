@@ -1,0 +1,12 @@
+/home/filipe/GameServer/Game.Shared/bin/Debug/net8.0/Game.Shared.deps.json
+/home/filipe/GameServer/Game.Shared/bin/Debug/net8.0/Game.Shared.dll
+/home/filipe/GameServer/Game.Shared/bin/Debug/net8.0/Game.Shared.pdb
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.csproj.AssemblyReference.cache
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.AssemblyInfoInputs.cache
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.AssemblyInfo.cs
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.csproj.CoreCompileInputs.cache
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.dll
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/refint/Game.Shared.dll
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/Game.Shared.pdb
+/home/filipe/GameServer/Game.Shared/obj/Debug/net8.0/ref/Game.Shared.dll
